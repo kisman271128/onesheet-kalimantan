@@ -4,7 +4,7 @@
     "sheet_name": "IPP",
     "depo": "Depo Sangatta",
     "total_kpis": 10,
-    "last_updated": "2026-12-04 11:45:22"
+    "last_updated": "2026-12-04 14:22:05"
   },
   "kpis": [
     {
@@ -13,11 +13,11 @@
       "weight": 20,
       "uom": "BP",
       "scoring": "General Scoring",
-      "target": "17266589855.29515",
-      "actual": 16957933959.5467,
-      "ach": "98.2%",
-      "score": 2,
-      "point": 0.4
+      "target": "0.0",
+      "actual": 0,
+      "ach": "0x7",
+      "score": null,
+      "point": null
     },
     {
       "kpi": "Drive ND : Sales Growth Whs Med & Small",
@@ -25,11 +25,11 @@
       "weight": 10,
       "uom": "BP",
       "scoring": "General Scoring",
-      "target": "5728058936.915033",
-      "actual": 6552805339.3959,
-      "ach": "14.4%",
-      "score": 5,
-      "point": 0.5
+      "target": "0.0",
+      "actual": 0,
+      "ach": "0x7",
+      "score": null,
+      "point": null
     },
     {
       "kpi": "%EC Salesman",
@@ -38,8 +38,8 @@
       "uom": "100.0%",
       "scoring": "General Scoring",
       "target": "0.71",
-      "actual": "54.0%",
-      "ach": "76.1%",
+      "actual": "58.3%",
+      "ach": "82.1%",
       "score": 1,
       "point": 0.1
     },
@@ -50,10 +50,10 @@
       "uom": "Index",
       "scoring": "Index Scoring",
       "target": "0.8033333333333332",
-      "actual": 0.8913,
-      "ach": "110.9%",
-      "score": 5,
-      "point": 0.5
+      "actual": "0x7",
+      "ach": "0x7",
+      "score": null,
+      "point": null
     },
     {
       "kpi": "CR Expansion - Direct (50% Rtl, 50% School)",
@@ -62,10 +62,10 @@
       "uom": "100.0%",
       "scoring": "General Scoring",
       "target": "40.0",
-      "actual": 59,
-      "ach": "136.7%",
-      "score": 5,
-      "point": 0.5
+      "actual": 0,
+      "ach": "0.0%",
+      "score": 1,
+      "point": 0.1
     },
     {
       "kpi": "Green Store (Depo Only) - phasing quarter",
